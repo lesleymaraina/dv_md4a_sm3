@@ -1,0 +1,150 @@
+---
+title: "Interactive Data Visualization as an Evidence Interface"
+author: "<br><br><span style='font-size:25px;'><strong>Lesley Chapman Hannah, Ph.D., M.S.</strong></span><br>College of Graduate Studies<br>Northeast Ohio Medical University"
+
+format: 
+  revealjs:
+    #theme: solarized
+    css: style.css
+    slide-number: true
+    chalkboard: 
+      buttons: false
+    preview-links: auto
+    logo: images/Flame.jpg
+    #css: styles.css
+    
+---
+
+## Dashboards in Biomedical Research: From Display to Evidence
+
+- Biomedical dashboards are increasingly used to summarize complex, evolving evidence—from clinical trial enrollment and safety signals to efficacy trends and biomarker responses
+- Evaluation of dashboards is often informal - in this lecture, we will discuss how dashboards operate as scientific evidence
+
+::: footer
+
+:::
+
+
+## Dashboards in Biomedical Research: From Display to Evidence
+
+- The following criteria can be used to define how a dashboard should be evaluated as scientific evidence by specifying the conditions under which its outputs used for downstream analysis or help inform clinical decision making
+- Four criteria include : clarity, correctness, accessibility, and reproducibility
+
+
+::: footer
+
+:::
+
+
+## <span style="font-size:80%">Four Criteria for Evaluating Dashboards as Evidence</span> {.smaller}
+
+- **Clarity**: ensures that populations, endpoints, and time horizons are unambiguous, preventing misinterpretation of results or inappropriate comparisons across cohorts or study phases
+- **Correctness**: ensures that what is displayed faithfully reflects validated analyses, rather than silently redefining denominators, endpoints, or time scales through visualization or aggregation choices
+- **Accessibility**: ensures that all intended scientific and clinical stakeholders can correctly interpret the evidence, reducing the risk of error due to miscommunication or cognitive overload
+- **Reproducibility**: ensures that the evidence presented can be traced, regenerated, and audited—an essential requirement for regulatory review, publication, and scientific credibility
+
+::: footer
+
+:::
+
+## <span style="font-size:80%">Clarity: What exactly am I looking at?</span> {.smaller}
+
+Clarity asks whether the dashboard makes its analytic meaning explicit. A user should be able to determine:
+
+- Who is included (the population or cohort)
+- What outcome is being shown (endpoint definition)
+- Over what time period (follow-up window, calendar time, or analysis period)
+
+::: footer
+
+:::
+
+
+## <span style="font-size:80%">Correctness: Does the visualization reflect findings of the analysis?</span> {.smaller}
+
+Correctness asks whether the visual encodings and transformations accurately represent a validated biomedical analysis
+
+Ensure that visual design choices—such as aggregation level, scale, or stratification—do not redefine denominators, endpoints, or time scales
+
+A user should be able to determine:
+
+  - What population each mark summarizes (counts, rates, normalized measures)
+  - How data have been aggregated or transformed (binning, smoothing, scaling)
+  - Whether axes, legends, and annotations reflect analytic definitions
+
+
+::: footer
+
+:::
+
+## <span style="font-size:80%">Accessibility: Can biomedical audiences correctly interpret the visualization?</span> {.smaller}
+
+Accessibility asks whether the visualization communicates evidence effectively to its intended biomedical audience
+
+A user should be able to determine:
+
+  - Distinguish signal from noise across multiple panels or dimensions
+  - Interpret uncertainty, variability, and comparison appropriately
+
+::: footer
+
+:::
+
+## <span style="font-size:80%">Reproducibility: Can this visual evidence be regenerated and verified?</span> {.smaller}
+
+Reproducibility asks whether the visualization can be traced back to data and code and recreated
+
+A user should be able to determine:
+
+  - How to regenerate the same visualization independently
+  - Which dataset and version underlie the figure
+  - Which parameters or filters define the displayed view
+
+::: footer
+
+:::
+
+
+## <span style="font-size:80%">Dashboards as Scientific Evidence Interfaces</span> {.smaller}
+
+- Example summarizes data from a multi-site oncology study designed to support early analytic sense-making
+- dataset includes heterogeneous disease types, variable follow-up, and both clinical and biomarker measurements
+- Example biomedical dashboard integrates:
+
+  - a short-term clinical endpoint
+  - a longitudinal biomarker trajectory
+  - patient-level verification data
+
+
+::: footer
+
+:::
+
+## <span style="font-size:80%"></span> {.smaller}
+
+*Navigate to dashboard*
+
+::: footer
+
+:::
+
+## <span style="font-size:80%">Summary</span> {.smaller}
+
+- Biomedical dashboards are evidence interfaces that influence how clinical and biological data are interpreted and used for decision-making 
+
+- Evaluating dashboards requires explicit attention to four criteria:
+
+  - Clarity: populations, endpoints, and time horizons must be unambiguous
+  - Correctness: visual encodings must faithfully reflect analytic definitions
+  - Accessibility: evidence must be interpretable by biomedical audiences without inducing error
+  - Reproducibility: views must be traceable, regenerable, and auditable
+
+- The dashboard example demonstrates how clinical endpoints, longitudinal biomarkers, and patient-level data can be integrated within a single analytical environment
+
+- The biomedical dashboard makes assumptions visible, exposes uncertainty, and allows reviewers to reconstruct exactly what was seen and why
+
+::: footer
+
+:::
+
+
